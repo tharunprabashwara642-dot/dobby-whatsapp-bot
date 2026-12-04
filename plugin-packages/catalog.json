@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-12-03T15:38:47.221Z",
+  "plugins": [
+    {
+      "name": "link-preview",
+      "version": "1.0.0",
+      "description": "Fetches the title and description of a public web link with SSRF protections.",
+      "permissions": [
+        "network"
+      ],
+      "dir": "link-preview",
+      "files": [
+        "manifest.json",
+        "index.js"
+      ],
+      "integrity": {
+        "manifest.json": "95d339835275c05efa5901e36ebf22067404fe7118cd13b85caeaea8a820fcd1",
+        "index.js": "0121de1e3de35a71cf6e4196d22c03e6342a29eeb8085d6c2b424c69ef584ad5"
+      }
+    },
+    {
+      "name": "notes",
+      "version": "1.0.0",
+      "description": "Private per-chat notes with save, list and delete commands.",
+      "permissions": [
+        "storage"
+      ],
+      "dir": "notes",
+      "files": [
+        "manifest.json",
+        "index.js"
+      ],
+      "integrity": {
+        "manifest.json": "99fc2832fa3e1f1143435b5ce1cd7a27506aa3af46d98a3cb3e7b2811eaf0e67",
+        "index.js": "e4fee8b8bbcdfc86d83c260eb19f1bd14d0e5053159ecf6425683797d625d3a9"
+      }
+    }
+  ]
+}

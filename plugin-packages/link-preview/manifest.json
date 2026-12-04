@@ -1,0 +1,11 @@
+{
+  "name": "link-preview",
+  "version": "1.0.0",
+  "description": "Fetches the title and description of a public web link with SSRF protections.",
+  "main": "index.js",
+  "author": "Dobby",
+  "license": "MIT",
+  "permissions": ["network"],
+  "files": ["manifest.json", "index.js"],
+  "dobby": { "minVersion": "1.4.0", "api": 1 }
+}
